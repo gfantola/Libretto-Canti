@@ -1,7 +1,9 @@
 # Libretto dei canti – San Paolo, Cagliari
 
-**Liturgia Digitale · Versione 1.1**  
+**Liturgia Digitale · Libretto 1.1 / Area capocoro 1.2**  
 Ultimo aggiornamento del libretto: 30 novembre 2026, ore 10:31 (ora italiana).
+
+Ultimo aggiornamento area capocoro: 30/11/2026 · 11:37 (ora italiana).
 
 Libretto digitale dei canti della Messa delle ore 17, progettato per la consultazione da smartphone durante la celebrazione.
 
@@ -30,9 +32,9 @@ Per ricevere una nuova programmazione è necessaria una connessione Internet. In
 ## Guida per il coro
 
 1. Aprire l'area capocoro dal collegamento in fondo al libretto o dall'indirizzo diretto.
-2. Accedere con le credenziali autorizzate (attualmente e-mail e password).
+2. Accedere con le credenziali autorizzate (nome utente o e-mail e password).
 3. Selezionare la data della celebrazione.
-4. Cercare i canti per numero o titolo e aggiungerli alla lista.
+4. Cercare i canti per numero, titolo o momento liturgico (ad es. Offertorio); è possibile anche selezionare una categoria dal menu. I filtri rimangono attivi dopo ogni aggiunta.
 5. Riordinarli secondo la sequenza prevista.
 6. Premere **Pubblica** e confermare.
 7. Verificare nel libretto pubblico, nella data corrispondente, la sezione Preferiti.
@@ -70,7 +72,7 @@ La Row Level Security (RLS) consente la consultazione pubblica della programmazi
 
 Creare gli utenti da Supabase → Authentication → Users, quindi inserire il relativo UID in `public.app_admins` tramite SQL Editor. Gli utenti operativi non devono essere membri dell'organizzazione Supabase né avere accesso a GitHub.
 
-È consigliato disabilitare la registrazione pubblica spontanea. Preferire account individuali per la tracciabilità; un eventuale account condiviso del coro richiede una password dedicata, distribuita in modo sicuro e cambiata quando cambia il gruppo autorizzato. Il futuro alias `coroeanimas` non è ancora implementato.
+È consigliato disabilitare la registrazione pubblica spontanea. Preferire account individuali per la tracciabilità; un eventuale account condiviso del coro richiede una password dedicata, distribuita in modo sicuro e cambiata quando cambia il gruppo autorizzato. Per gli account con alias, creare un utente con indirizzo `nomeutente@example.com` e Auto Confirm User; nella pagina di accesso basta digitare il nome utente. Il suffisso viene aggiunto automaticamente. Gli indirizzi reali continuano a funzionare. Gli alias senza casella reale non consentono il recupero autonomo della password. Per ora gli account sono creati manualmente; inviti SMTP e ruoli multipli sono evoluzioni future.
 
 La URL del progetto e la publishable key sono utilizzabili dal frontend pubblico con RLS attiva. Non inserire mai nel repository password, secret key o service_role key. Non pubblicare credenziali nel README.
 
@@ -99,6 +101,9 @@ L'infrastruttura Liturgia Digitale è predisposta per eventuali integrazioni con
 Il catalogo deriva dal documento «Libretto Canti Messa Ore 17.pdf». I diritti sui testi, sulle musiche e sulle immagini restano ai rispettivi titolari. La disponibilità del codice non implica una licenza di riutilizzo dei contenuti: verificare le autorizzazioni necessarie alla pubblicazione e diffusione.
 
 ## Cronologia
+
+- **Area capocoro 1.2 — 30/11/2026 · 11:37:** ricerca per momento liturgico, filtro categoria e categorie visibili nei risultati, secondo l’indice originale.
+- **Area capocoro 1.1:** accesso con nome utente o e-mail.
 
 - **1.1 — 30/11/2026, 10:31:** integrazione Supabase, programmazione condivisa, area capocoro e footer di versione.
 - **1.0:** libretto digitale con ricerca, filtri, preferiti personali e lettura offline.
