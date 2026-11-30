@@ -1,9 +1,9 @@
 # Libretto dei canti – San Paolo, Cagliari
 
-**Liturgia Digitale · Libretto 1.1 / Area capocoro 1.2**  
+**Liturgia Digitale · Libretto 1.1 / Area capocoro 1.3**  
 Ultimo aggiornamento del libretto: 30 novembre 2026, ore 10:31 (ora italiana).
 
-Ultimo aggiornamento area capocoro: 30/11/2026 · 11:37 (ora italiana).
+Ultimo aggiornamento area capocoro: 30/11/2026 · 11:40 (ora italiana).
 
 Libretto digitale dei canti della Messa delle ore 17, progettato per la consultazione da smartphone durante la celebrazione.
 
@@ -34,7 +34,7 @@ Per ricevere una nuova programmazione è necessaria una connessione Internet. In
 1. Aprire l'area capocoro dal collegamento in fondo al libretto o dall'indirizzo diretto.
 2. Accedere con le credenziali autorizzate (nome utente o e-mail e password).
 3. Selezionare la data della celebrazione.
-4. Cercare i canti per numero, titolo o momento liturgico (ad es. Offertorio); è possibile anche selezionare una categoria dal menu. I filtri rimangono attivi dopo ogni aggiunta.
+4. Cercare i canti per numero, titolo o momento liturgico (ad es. Offertorio) nel campo «Aggiungi canti». La ricerca rimane attiva dopo ogni aggiunta.
 5. Riordinarli secondo la sequenza prevista.
 6. Premere **Pubblica** e confermare.
 7. Verificare nel libretto pubblico, nella data corrispondente, la sezione Preferiti.
@@ -102,6 +102,7 @@ Il catalogo deriva dal documento «Libretto Canti Messa Ore 17.pdf». I diritti 
 
 ## Cronologia
 
+- **Area capocoro 1.3 — 30/11/2026 · 11:40:** ricerca unificata nel campo «Aggiungi canti», senza menu categoria.
 - **Area capocoro 1.2 — 30/11/2026 · 11:37:** ricerca per momento liturgico, filtro categoria e categorie visibili nei risultati, secondo l’indice originale.
 - **Area capocoro 1.1:** accesso con nome utente o e-mail.
 
